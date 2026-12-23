@@ -37,6 +37,14 @@ Clínicas com equipe, pet shop e creche/hotel no mesmo sistema exigem isolamento
 ### 4. Documento clínico verificável
 Receita com QR Code leva a uma página pública de verificação com impressão/PDF, e anulação invalida o documento de forma rastreável.
 
+## 👥 Para quem é
+
+- **Veterinário volante/domiciliar:** prontuário por voz no celular, agenda, financeiro e Pix direto na conta.
+- **Clínica e equipe:** prontuário compartilhado, internação, estoque, exames e permissões por papel.
+- **Pet shop, creche e hotel:** agenda de serviços e operação integrada à clínica no plano 360°.
+
+Teste gratuito de 14 dias em [nexovet.app.br](https://nexovet.app.br), sem cartão.
+
 ## 💻 Stack tecnológico
 
 Next.js · TypeScript · React · Tailwind CSS · Supabase (PostgreSQL, RLS, Auth, Storage) · Vercel · GitHub Actions · Vitest · Playwright · IA generativa · Pix/Asaas
